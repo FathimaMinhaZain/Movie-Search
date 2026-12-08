@@ -64,7 +64,4 @@ frontend/
 
 The app uses TMDB's `/movie/popular` and `/search/movie` endpoints. API configuration is handled in `frontend/src/services/api.js`.
 
-https://www.themoviedb.org/settings/api
-=======
-api: https://www.themoviedb.org/settings/api
->>>>>>> fb40018e693ed71327d0a8719bdde61130bc1526
+https://www.themoviedb.org/
