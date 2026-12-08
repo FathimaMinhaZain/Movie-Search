@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Movie Search
 
 A responsive movie discovery app built with React and Vite. Browse popular movies, search for a title using The Movie Database (TMDB) API, and save favorites in your browser.
